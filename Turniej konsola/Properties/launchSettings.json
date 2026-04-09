@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Turniej konsola": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
